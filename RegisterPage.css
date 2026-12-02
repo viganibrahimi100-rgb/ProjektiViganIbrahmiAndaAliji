@@ -2,3 +2,48 @@ body{
     background-color: gray; margin: 0%;
 
 }
+
+
+.faqja{
+    background-color: aliceblue;display: flex; gap: 20px; min-height: 100vh;
+}
+
+section{
+    flex: 1;
+    height: 800px;
+    width: 300;
+    padding: 20px;
+    background-color: azure;
+    box-sizing: border-box;
+}
+
+aside{
+    flex: 1;
+    background-color: blue;
+    
+}
+
+aside img{
+    width: 80%;
+    height: 80%;
+    object-fit: cover;
+}
+.Titulli{
+    color: black;
+    border-bottom: 3px solid black;
+    text-align: center;
+    font-size: 19px;
+}
+
+#Thenie{
+    font-size: 11px;
+}
+
+.Butoni{
+    color: white;
+    width: 270px;
+    height: 50px;
+    background-color: orange;
+    border-radius: 5px;
+    cursor: pointer;
+}
