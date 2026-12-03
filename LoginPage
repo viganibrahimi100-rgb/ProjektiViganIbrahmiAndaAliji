@@ -1,6 +1,112 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
+<title>Login</title>
+
+<link rel="stylesheet" href="LoginPage.css">
+</head>
+
+<body>
+    <header class="Titulli">
+   <div id="Kompania">
+            <h1>PrishtinaFashion</h1>
+        </div>
+
+        <div id="Thenie">
+            <h2>Porosit prej shpisë</h2>
+        </div>
+
+    </header>
+
+
+    <main class="Kontejner">
+
+        <section class="Section">
+
+            <h1>Login</h1>
+
+            <p>Welcome back! Please login to your account.</p>
+
+
+            <form class="Info">
+
+                <div class="Inputi">
+                    <input type="email"
+                    name="Email"
+                    placeholder="Enter your Email"
+                    required>
+                </div>
+
+                <br>
+
+                <div class="Inputi">
+                    <input type="password"
+                    name="Password"
+                    placeholder="Enter your Password"
+                    required>
+                </div>
+
+                <br>
+
+                <div class="Forgot">
+                    <a href="#">Forgot Password?</a>
+                </div>
+
+                <br>
+
+                <div class="ButoniKyresor">
+
+                    <button type="submit" class="Butoni">
+                        LOGIN
+                    </button>
+
+                </div>
+
+                <p>
+                    Don't have an account?
+                    <a href="RegisterPage.html">Sign Up</a>
+                </p>
+
+            </form>
+
+
+            <div class="Buttonamelogo">
+
+                <button class="Butoni social">
+                    <img src="downloadgoogle.jpg"
+                    alt="Google" width="50" height="50">
+                </button>
+
+                <button class="Butoni social">
+                    <img src="downloadApple.png"
+                    alt="Apple" width="50" height="50">
+                </button>
+
+                <button class="Butoni social">
+                    <img src="downloadFacebook.png"
+                    alt="Facebook" width="50" height="50">
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <aside class="Background dizajn">
+
+            <img src="images (5).jpg"
+            alt="Fashion"
+            height="500"
+            width="500">
+
+        </aside>
+
+    </main>
+
+</body>
+</html>
+
 
 
