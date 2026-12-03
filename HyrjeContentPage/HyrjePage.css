@@ -1,0 +1,39 @@
+nav{
+    display: flex;
+    flex-direction: row;
+    gap: 10;
+    background-color: black;
+    padding: 15px 30px;
+
+}
+
+.Kompania{
+    color: white;
+    font-weight: bold;
+}
+
+.Opcione{
+    display: flex;
+    gap: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.Kerko{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 25px;
+    padding: 8px 15px;
+}
+
+.Ikonat{
+    display: flex;
+    gap: 20px;
+    font-size: 22px;
+}
+
+main{
+    align-items: center;
+}
