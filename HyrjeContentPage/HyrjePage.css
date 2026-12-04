@@ -1,22 +1,37 @@
 nav{
     display: flex;
     flex-direction: row;
-    gap: 10;
+    gap: 30px;
     background-color: black;
     padding: 15px 30px;
 
 }
 
-.Kompania{
+.Kompania h3{
     color: white;
+    margin: 0;
     font-weight: bold;
+    white-space: nowrap;
 }
 
 .Opcione{
     display: flex;
     gap: 25px;
-    font-weight: bold;
+}
+
+.Opcione a{
     text-decoration: none;
+}
+
+.Opcione h4{
+    margin: 0;
+    color: white;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.Opcione a:hover h4{
+    color: #8a7dff;
 }
 
 .Kerko{
@@ -24,8 +39,10 @@ nav{
     display: flex;
     align-items: center;
     background-color: white;
+    gap: 10px;
     border-radius: 25px;
-    padding: 8px 15px;
+    padding: 8px 18px ;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
 }
 
 .Ikonat{
