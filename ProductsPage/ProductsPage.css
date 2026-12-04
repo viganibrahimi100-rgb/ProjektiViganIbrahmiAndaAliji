@@ -1,0 +1,74 @@
+nav{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    background-color: black;
+    padding: 15px 30px;
+
+}
+
+.Kompania h3{
+    color: white;
+    margin: 0;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.Opcione{
+    display: flex;
+    gap: 25px;
+}
+
+.Opcione a{
+    text-decoration: none;
+}
+
+.Opcione h4{
+    margin: 0;
+    color: white;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.Opcione a:hover h4{
+    color: #8a7dff;
+}
+
+.Kerko{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    background-color: white;
+    gap: 10px;
+    border-radius: 25px;
+    padding: 8px 18px ;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.Kerko input{
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 15px;
+}
+
+.Kerko i{
+    color: #333;
+    cursor: pointer;
+}
+.Ikonat{
+    display: flex;
+    gap: 20px;
+    font-size: 22px;
+}
+
+.Ikonat a{
+    color: white;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.Ikonat a:hover{
+    color: #8a7dff;
+}
