@@ -45,12 +45,72 @@ nav{
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
 }
 
+.Kerko input{
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 15px;
+}
+
+.Kerko i{
+    color: #333;
+    cursor: pointer;
+}
 .Ikonat{
     display: flex;
     gap: 20px;
     font-size: 22px;
 }
 
+.Ikonat a{
+    color: white;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.Ikonat a:hover{
+    color: #8a7dff;
+}
+
 main{
+    position: relative;
+    width: 100%;
+    height: calc(100vh - 70px);
+    overflow: hidden;
+}
+
+.hero-foto{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+.Titulli{
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
     align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: black;
+
+}
+
+.Titulli p:first-child{
+    font-size: 80px;
+    font-weight: bold;
+    margin: 0;
+    letter-spacing: 3px;
+
+}
+
+.Titulli p:last-child{
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0;
+    
 }

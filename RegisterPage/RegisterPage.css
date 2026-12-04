@@ -2,7 +2,7 @@ body{
     
     color: black;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    background-color: bisque;
+    background-color: gray;
 }
 
 .Kontejner{
@@ -29,6 +29,7 @@ section{
     align-items: center;
     justify-content: center;
     text-align: center;
+    
 }
 
 aside{
