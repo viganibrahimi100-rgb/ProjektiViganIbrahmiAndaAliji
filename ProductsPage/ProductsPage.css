@@ -95,3 +95,18 @@ nav{
     height: 200px;
     object-fit: contain;
 }
+
+.ButoniSHPORTES{
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 24px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.Shitesi{
+    text-decoration: none;
+}
+
