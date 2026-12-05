@@ -57,11 +57,11 @@ aside img{
 }
 
 .Info{
+    text-align: center;
     display: flex;
     align-items: center;
     flex-direction: column;
 }
-
 .Butonamelogo{
     display: flex;
     align-items: center;
