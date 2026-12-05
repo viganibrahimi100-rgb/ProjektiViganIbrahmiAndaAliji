@@ -72,3 +72,26 @@ nav{
 .Ikonat a:hover{
     color: #8a7dff;
 }
+
+.Produktet{
+    display: grid;
+    grid-template-columns: repeat(auto fill, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 30px;
+}
+
+.Produkti{
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: 0.2s;
+}
+
+.Produkti img{
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
