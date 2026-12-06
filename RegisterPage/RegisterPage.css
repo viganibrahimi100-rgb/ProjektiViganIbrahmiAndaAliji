@@ -6,7 +6,7 @@ body{
     align-items: center;
     justify-content: center;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    background-color: gray;
+    background-color: white;
 }
 
 .Kontejner{
@@ -82,4 +82,29 @@ aside img{
     border: 1px solid #ccc;
     border-radius: 12px;
     padding: 8px 14px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    max-width: 320px;
+    padding: 12px 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    background: #fafafa;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+input::placeholder {
+    color: #999;
+}
+
+input:focus {
+    border-color: #8a7dff;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(138, 125, 255, 0.2);
 }
