@@ -11,8 +11,8 @@ body{
 
 .Kontejner{
     width: 90%;
-    max-width: 2000px;
-    min-height: 400px;
+    max-width: 900px;
+    min-height: 600px;
     display: flex;
     flex-direction: row;
     align-items: stretch;
@@ -35,6 +35,15 @@ section{
     align-items: center;
     justify-content: center;
     text-align: center;
+    padding: 20px;
+    
+}
+
+form{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 12px;
     
 }
 
@@ -43,7 +52,7 @@ aside{
 }
 
 aside img{
-    position: absolute;
+    
     top: 0;
     left: 0;
     width: 100%;
@@ -67,6 +76,7 @@ aside img{
     padding: 10px 24px;
     cursor: pointer;
     transition: 0.2s;
+    min-width: 300px;
 }
 
 
@@ -93,6 +103,18 @@ input:focus {
     background: #fff;
     box-shadow: 0 0 0 3px rgba(138, 125, 255, 0.2);
 }
+
+.checkbox{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+
+}
+
+
 
 
 
