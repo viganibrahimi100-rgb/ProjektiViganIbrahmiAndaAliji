@@ -22,9 +22,7 @@ body{
     overflow: hidden;
 }
 
-header{
-    text-align: center;
-}
+
 
 section, aside{
     flex: 1 1 0;
