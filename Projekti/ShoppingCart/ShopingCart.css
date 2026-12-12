@@ -84,8 +84,12 @@ body{
 }
 
 .Qendra{
-    width: 85%;
-    margin: 50px;
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
 }
 
 .Qendra h1{
@@ -93,7 +97,7 @@ body{
 }
 
 .Produktet{
-    width: 65%;
+    width: 72%;
     display: flex;
     flex-direction: column;
     padding: 20px;
@@ -104,6 +108,7 @@ body{
     display: flex;
     align-items: center;
     justify-content: space-between;
+    width: 100%;
     padding: 20px;
     border-radius: 10px;
 }
@@ -151,5 +156,23 @@ body{
     border-radius: 8px;
     padding: 10px 24px;
     cursor: pointer;
-    transition: 0.2s;
+   transition: 0.2s;
+}
+
+main{
+    display: flex;
+    align-items: center;
+
+}
+
+section{
+    flex: 3;
+}
+
+aside{
+    flex: 1;
+}
+
+aside{
+    
 }
