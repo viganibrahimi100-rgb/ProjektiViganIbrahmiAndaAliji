@@ -11,8 +11,8 @@ body{
 
 .Kontejner{
     width: 90%;
-    max-width: 2000px;
-    min-height: 400px;
+    max-width: 900px;
+    min-height: 600px;
     display: flex;
     flex-direction: row;
     align-items: stretch;
@@ -94,7 +94,7 @@ input[type="password"] {
     font-family: inherit;
     background: #fafafa;
     outline: none;
-    transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+    transition: border-color 0.2s, box-shadow 0.2s;
 }
 
 input::placeholder {
